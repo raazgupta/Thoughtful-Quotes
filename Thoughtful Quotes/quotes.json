@@ -2029,7 +2029,7 @@
         "germanTranslation": "Wenn du drei Tage lang Bettler bist, wirst du nicht aufhören können",
         "germanAuthor": ""
     },
-    "209": {
+    "503": {
         "quoteLanguage": "Japanese",
         "quote": "痘痕も笑窪",
         "romaji": "Abata mo ekubo",
@@ -2379,7 +2379,7 @@
         "germanTranslation": "Am Rande des wilden Stromes stand er und träumte einen mächtigen Traum.",
         "germanAuthor": "Alexander Pushkin"
     },
-    "243": {
+    "504": {
         "quoteLanguage": "English",
         "quote": "Better the illusions that exalt us than ten thousand truths",
         "romaji": "",
@@ -2469,7 +2469,7 @@
         "germanTranslation": "Vorurteil, ein schmutziges Wort, und Glaube, ein reines, haben etwas gemeinsam: Beide beginnen dort, wo die Vernunft endet.",
         "germanAuthor": "Harper Lee"
     },
-    "251": {
+    "505": {
         "quoteLanguage": "English",
         "quote": "If we wait for the moment when everything, absolutely everything is ready, we shall never begin.",
         "romaji": "",
@@ -4968,5 +4968,35 @@
         "englishAuthor": "",
         "germanTranslation": "Schulden sind die Sklaverei der Freien.",
         "germanAuthor": "Publilius Syrus"
+    },
+    "506": {
+        "quoteLanguage": "English",
+        "quote": "We are all in the gutter, but some of us are looking at the stars.",
+        "romaji": "",
+        "author": "Oscar Wilde",
+        "englishTranslation": "",
+        "englishAuthor": "",
+        "germanTranslation": "Wir liegen alle in der Gosse, aber einige von uns blicken zu den Sternen.",
+        "germanAuthor": "Oscar Wilde"
+    },
+    "507": {
+        "quoteLanguage": "English",
+        "quote": "To be rooted is perhaps the most important and least recognized need of the human soul.",
+        "romaji": "",
+        "author": "Simone Weil",
+        "englishTranslation": "",
+        "englishAuthor": "",
+        "germanTranslation": "Verwurzelt zu sein ist vielleicht das wichtigste und am wenigsten anerkannte Bedürfnis der menschlichen Seele.",
+        "germanAuthor": "Simone Weil"
+    },
+    "508": {
+        "quoteLanguage": "Deutsch",
+        "quote": "Man muss noch Chaos in sich haben, um einen tanzenden Stern gebären zu können.",
+        "romaji": "",
+        "author": "Friedrich Nietzsche",
+        "englishTranslation": "One must still have chaos in oneself to be able to give birth to a dancing star.",
+        "englishAuthor": "Friedrich Nietzsche",
+        "germanTranslation": "",
+        "germanAuthor": ""
     }
 }
